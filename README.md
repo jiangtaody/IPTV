@@ -2,7 +2,7 @@
 
 ![IPTV直播源&工具](https://b2.wwkejishe.top/WP-CDN-02/uPic/2022091029.webp)
 
-**更新日期：2026年11月21日** 
+**更新日期：2026年12月11日** 
 
 更新内容：请查看[更新日志](#更新日志)
 
@@ -122,7 +122,7 @@ CCTV-1综合,http://121.24.98.226:8090/hls/9/index.m3u8
 | [iptv-org/iptv](https://github.com/iptv-org/iptv)            | 收集世界各地公开提供的 IPTV（互联网协议电视）频道。          | 2025         |
 | [joevess/IPTV](https://github.com/joevess/IPTV)              | 自动整合好趣网直播源+TVBox直播源+其他网上直播源 择取分辨率、速度最佳视频流、央视台+卫视台直播源 | 2025         |
 | [Rivens7/Livelist](https://github.com/Rivens7/Livelist)      | IPTV-ipv6直播源同步及常看直播                                | 2025         |
-| [wcb1969/iptv](https://github.com/wcb1969/iptv)              | 一些自己整合的直播源                                         | 2025         |
+| ~~wcb1969/iptv（已失效）~~              | 一些自己整合的直播源                                         | 2025         |
 | [iptv-org/awesome-iptv](https://github.com/iptv-org/awesome-iptv) | 与 IPTV 相关的资源精选列表                                   | 2025         |
 | ~~[Moexin/IPTV: MyIPTV](https://github.com/Moexin/IPTV)~~    | 包含成人源                                                   | 2025         |
 | ~~[Ftindy/IPTV-URL](https://github.com/Ftindy/IPTV-URL)~~    | 包含Ftindy精选、BigBigGrandG、APTV、YanG、EPG节目单          | 2025         |
@@ -160,12 +160,12 @@ CCTV-1综合,http://121.24.98.226:8090/hls/9/index.m3u8
 
 - 范明明（[fanmingming Github仓库地址](https://github.com/fanmingming/live)）直播源，纯IPv6源
   - `https://raw.githubusercontent.com/fanmingming/live/main/tv/m3u/ipv6.m3u`
-  - 范明明直播源国内镜像加速地址：`https://live.fanmingming.cn/tv/m3u/ipv6.m3u`
+  - 范明明直播源国内镜像加速地址：~~https://live.fanmingming.cn/tv/m3u/ipv6.m3u~~（已失效）
 
 - [YueChan](https://github.com/YueChan/Live) 直播源，纯 IPv6：`https://raw.githubusercontent.com/YueChan/Live/main/IPTV.m3u`
 - whpsky 源，纯 IPv6：~~https://raw.githubusercontent.com/whpsky/iptv/main/chinatv.m3u~~
 - ZhangHongGuang源，纯IPv6：~~https://raw.githubusercontent.com/zhanghongguang/zhanghongguang.github.io/main/IPV6_IPTV.m3u~~
-- `https://gitee.com/xxy002/zhiboyuan/raw/master/dsy`（央视频道、卫视频道、港澳台、数字电视、动漫）
+- ~~https://gitee.com/xxy002/zhiboyuan/raw/master/dsy~~（已失效）
 
 ### 部分海外源
 
@@ -344,7 +344,7 @@ CCTV-1综合,http://121.24.98.226:8090/hls/9/index.m3u8
 
 ### F1 Apple TV 4K杜比视界直播
 
-本期圣保罗F1练习赛一已经开赛，Apple TV 规格再次拔高为 4K杜比视界：3840x2160 · 15.32Mbps · hvc1.2.4.L153.B0，en · joc ec-3 · 770kbps（5.1声道）。F1直播均在：`https://kan.waiguotai.top/other.m3u`（来自：[IPTV直播源总部](https://t.me/iptvorganization/164)）
+本期圣保罗F1练习赛一已经开赛，Apple TV 规格再次拔高为 4K杜比视界：3840x2160 · 15.32Mbps · hvc1.2.4.L153.B0，en · joc ec-3 · 770kbps（5.1声道）。F1直播均在：~~https://kan.waiguotai.top/other.m3u~~（来自：[IPTV直播源总部](https://t.me/iptvorganization/164)）
 
 > 看不了的用香港节点。
 
@@ -826,7 +826,7 @@ http://epg.aptvapp.com/xml
 
 1. 观看电视直播，支持央视和地方台。 操作简单，打开即看，方便中老年人使用，让电视回归本质。
 2. 部分频道目前仅支持 IPV6 网络，IPV4 网络无法播放。
-3. IPV6 测试[地址1](http://test-ipv6.com/)，[地址2](http://ipv6-test.ch/index.html.zh_CN)，如显示运营商已接入 IPV6 但无法访问 IPV6 网站，需要在路由器设置打开 IPV6 功能([华为路由器参考](https://consumer.huawei.com/cn/support/content/zh-cn00685838/#:~:text=通过智慧生活 App 设置 1 手机%2F平板连接到路由器的 Wi-Fi。 2 打开智慧生活,点击 IPv6 。 点击 IPv6 开关，开启或关闭 IPv6 功能。),[小米路由器参考](https://cdn.cnbj1.fds.api.mi-img.com/ics-resources/articles/6055c933ec317cb4ee2d0103.html))
+3. IPV6 测试[地址1](http://test-ipv6.com/)，如显示运营商已接入 IPV6 但无法访问 IPV6 网站，需要在路由器设置打开 IPV6 功能([华为路由器参考](https://consumer.huawei.com/cn/support/content/zh-cn00685838/#:~:text=通过智慧生活 App 设置 1 手机%2F平板连接到路由器的 Wi-Fi。 2 打开智慧生活,点击 IPv6 。 点击 IPv6 开关，开启或关闭 IPv6 功能。),[小米路由器参考](https://cdn.cnbj1.fds.api.mi-img.com/ics-resources/articles/6055c933ec317cb4ee2d0103.html))
 4. 仅支持安卓 6.0 及以上版本
 
 ![SimpleTV](https://cdn.wwkejishe.top/wp-cdn-02/2024/20241217104118558.webp)
@@ -1403,7 +1403,7 @@ IPTV Pro 即交互式网络电视，是一种利用宽带网，集互联网、�
 
 ### 云影空蒙
 
-[云影空蒙](https://pan.quark.cn/s/ae67460312a5)（[使用文档](https://www.yuque.com/morishizaizuoshimoni/yykm/vghn0bubm1m8tt97?singleDoc)）是一款专为影视爱好者设计的电视直播TV应用。虽然此版本为空壳版，不自带任何资源，但用户可以通过自定义添加直播源的方式，自由配置想要观看的内容。支持测试开机自启，可以设置为默认进入设置页或直接进入直播界面。播放体验流畅，提供高清画质，是打造个性化电视直播平台的理想选择。
+[云影空蒙](https://pan.quark.cn/s/ae67460312a5)（使用文档已失效）是一款专为影视爱好者设计的电视直播TV应用。虽然此版本为空壳版，不自带任何资源，但用户可以通过自定义添加直播源的方式，自由配置想要观看的内容。支持测试开机自启，可以设置为默认进入设置页或直接进入直播界面。播放体验流畅，提供高清画质，是打造个性化电视直播平台的理想选择。
 
 ![云影空蒙最新版本](https://cdn.wwkejishe.top/wp-cdn-02/2026/20260204202032421.png)
 
@@ -1842,7 +1842,7 @@ EPG 显示问题通常有以下解决方案：
 
 ### 猫影视（不推荐）
 
-猫影视是一款可以直接观看各种电视剧资源的电视盒子app，当下流行的影视TV、TVbox、宝盒、影视仓、小苹果等等一众换壳软件都是由他而来。现猫影视已发布支持iOS、iPad，Win，Mac以及Android的全新版本。（源码地址：[catvod/CatVodOpen](https://github.com/catvod/CatVodOpen/releases)）
+猫影视是一款可以直接观看各种电视剧资源的电视盒子app，当下流行的影视TV、TVbox、宝盒、影视仓、小苹果等等一众换壳软件都是由他而来。现猫影视已发布支持iOS、iPad，Win，Mac以及Android的全新版本。（源码地址：~~catvod/CatVodOpen~~（已失效））
 
 ### 小电视（不推荐）
 
